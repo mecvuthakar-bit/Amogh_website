@@ -1,0 +1,6 @@
+A soft original romantic instrumental is already included as:
+
+our-song.mp3
+
+It starts when the envelope is opened and then loops softly.
+To use your own song, replace our-song.mp3 with another MP3 using the exact same filename.
