@@ -25,8 +25,11 @@ app.use(express.json({ limit: "30kb" }));
 app.use(express.urlencoded({ extended: true, limit: "30kb" }));
 app.use(morgan("dev"));
 
-app.get("/api/health", (_req, res) => {
-  res.json({ success: true, message: "Still Us API is healthy" });
+app.get("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Still Us backend is running ❤️",
+  });
 });
 
 app.use("/api/responses", responseRoutes);
